@@ -1,3 +1,8 @@
+/** Write a Java program that takes N integers as input and builds a doubly linked list from them, inserting each value
+at the end so the nodes stay in the same order as the input. For every new node, set its prev reference to the
+current last node and the next reference of the current last node to the new node. Then print the list from head to
+tail using the next references, and from tail to head using the prev references. **/
+
 import java.util.Scanner;
 class Node {
     int data;
@@ -22,7 +27,7 @@ public class Ques1 {
             tail = newNode;
         }
     }
-    static void printForward() {
+    static void printFrwd() {
         Node temp = head;
         while (temp != null) {
             System.out.print(temp.data + " ");
@@ -30,7 +35,7 @@ public class Ques1 {
         }
         System.out.println();
     }
-    static void printBackward() {
+    static void printBcrd() {
         Node temp = tail;
         while (temp != null) {
             System.out.print(temp.data + " ");
@@ -45,7 +50,7 @@ public class Ques1 {
             int data = sc.nextInt();
             insert(data);
         }
-        printForward();
-        printBackward();
+        printFrwd();
+        printBcrd();
     }
 }
